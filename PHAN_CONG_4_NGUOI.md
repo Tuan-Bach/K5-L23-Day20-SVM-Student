@@ -140,7 +140,7 @@ Bạn phụ trách **kiểm tra lỗi, phân xử bản chuẩn `team-gold`, ch�
   - Mở `iaa_v0.md`, chọn 3 chỗ bất đồng lớn nhất gửi `hungnv0903` làm CR.
 - [x] **Bước 3 — Kiểm cuốn chiếu các clip riêng**: *(đã chạy `check_tracks` cả 6 clip riêng, còn mở CVAT xác nhận các dòng gợi ý QCV-21/23/24)*
   - Cứ `Tuan-Bach` hoặc `hungvu208` push xong clip riêng nào vào `submission/cvat_export/v1/`, chạy ngay `py -m svmlab.check_tracks <file.xml>` để bắt lỗi `QCV-21..24` và điền vào `submission/qc2_sheet.csv` (tổng ≥ 60 nhãn hợp lệ trên cả 7 clip).
-- [ ] **Bước 4 — Task 6: Tạo `team-gold` cho `clip_086`**:
+- [x] **Bước 4 — Task 6: Tạo `team-gold` cho `clip_086`**: *(đã xuất `N04_clip_086_team-gold.xml` và điền đủ 63/60 nhãn trong `qc2_sheet.csv`)*
   1. Khi có 2 file `v1` (`N04_clip_086_tuanbach.xml` và `N04_clip_086_hungvu.xml`), tạo **Task mới** trên CVAT với `clip_086.mp4`.
   2. Bấm `Actions → Upload annotations → CVAT for video 1.1`, nạp 1 file `v1` làm nền.
   3. Đối chiếu 2 bản theo `guideline_v1`, sửa các chỗ lệch thành bản chuẩn rồi xuất ra **`submission/cvat_export/v1/N04_clip_086_team-gold.xml`**.

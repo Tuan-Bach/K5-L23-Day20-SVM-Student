@@ -53,3 +53,12 @@ L051,clip_023,20,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần review
 L052,clip_023,35,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
 L053,clip_023,49,2,traffic_light,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
 L054,clip_023,14,3,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L055,clip_086,0,0,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L056,clip_086,25,0,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L057,clip_086,0,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L058,clip_086,30,1,lane,,,,no,check_tracks gợi ý QCV-23 (13.8 px) - reviewer xác nhận trong CVAT
+L059,clip_086,49,1,lane,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L060,clip_086,25,2,road_curb,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L061,clip_086,4,3,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L062,clip_086,18,3,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
+L063,clip_086,38,4,traffic_sign,,,,no,check_tracks 0 ứng viên - cần reviewer xác nhận mắt
