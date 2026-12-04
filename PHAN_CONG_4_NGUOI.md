@@ -56,7 +56,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
      - `submission/cvat_export/v1/N04_clip_011_tuanbach.xml`
      - `submission/cvat_export/v1/N04_clip_023_tuanbach.xml`
   3. Xong clip nào push clip đó lên GitHub ngay để `huudang-de` kiểm QC luôn.
-- [ ] **Bước 5 — Task 6: Gán Vòng 2 (`v1`) trên `clip_086`**:
+- [x] **Bước 5 — Task 6: Gán Vòng 2 (`v1`) trên `clip_086`**:
   1. Đọc `submission/guideline_v1.pdf` của `hungnv0903` (các quy tắc mới đã được duyệt).
   2. Sửa lại task `N04_clip_086_tuanbach` trên CVAT theo quy tắc mới, xuất lại XML → lưu vào `submission/cvat_export/v1/N04_clip_086_tuanbach.xml` rồi push lên GitHub.
 
@@ -89,7 +89,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip
      - `submission/cvat_export/v1/N04_clip_164_hungvu.xml`
      - `submission/cvat_export/v1/N04_clip_421_hungvu.xml`
   3. Xong clip nào push clip đó lên GitHub ngay.
-- [ ] **Bước 5 — Task 6: Gán Vòng 2 (`v1`) trên `clip_086`**:
+- [x] **Bước 5 — Task 6: Gán Vòng 2 (`v1`) trên `clip_086`**:
   1. Đọc `submission/guideline_v1.pdf`, sửa lại task `N04_clip_086_hungvu` trên CVAT.
   2. Xuất lại XML → lưu vào `submission/cvat_export/v1/N04_clip_086_hungvu.xml` rồi push lên GitHub.
 - [ ] **Bước 6 — Cuối buổi**: Điền phần mẫu `submission/exit_ticket_retro.md` (3 câu tự chấm + 3 câu retro) hoặc form của lớp.
