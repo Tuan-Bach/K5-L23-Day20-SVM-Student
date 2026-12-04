@@ -1,6 +1,6 @@
 # Nhóm Day 20
 
-- Level học: …
+- Level học: L2
 - Hình thức: nhóm
 - Mã nhóm hoặc mã cá nhân Coach cấp: N04
 - Làm cá nhân: không áp dụng
