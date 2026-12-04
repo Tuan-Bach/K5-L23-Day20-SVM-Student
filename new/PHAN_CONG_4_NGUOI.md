@@ -17,16 +17,16 @@
 ### Người 1 (`Tuan-Bach`) — Annotator 1 (Gán độc lập + Pre-label)
 *Làm từ đầu đến cuối, không chờ ai:*
 1. **Task 2 (Pre-label)**: Lấy XML pre-label `clip_092` (2 track `YOLOE-26s-seg`), review trong CVAT, xuất XML gốc + XML đã sửa vào `submission/prelabel/`, chạy `svmlab.prelabel_acceptance` → ra `submission/prelabel_report.md`.
-2. **Task 3 (Round 1)**: Gán độc lập `clip_092` (50 frame, Track mode), xuất `v0` vào `submission/cvat_export/v0/<team>_clip_092_p1.xml`.
+2. **Task 3 (Round 1)**: Gán độc lập `clip_092` (50 frame, Track mode), xuất `v0` vào `submission/cvat_export/v0/N04_clip_092_tuanbach.xml`.
 3. **Clip riêng (3 clip)**: Gán độc lập 3 clip riêng đầu tiên được phân, xuất bản cuối vào `submission/cvat_export/v1/`.
-4. **Task 6 (Round 2)**: Cập nhật `clip_092` theo `guideline_v1` (nếu có CR duyệt), xuất `v1` vào `submission/cvat_export/v1/<team>_clip_092_p1.xml`.
+4. **Task 6 (Round 2)**: Cập nhật `clip_092` theo `guideline_v1` (nếu có CR duyệt), xuất `v1` vào `submission/cvat_export/v1/N04_clip_092_tuanbach.xml`.
 
 ### Người 2 (`huongvu208`) — Annotator 2 (Gán độc lập + Ca khó ban đầu)
 *Làm song song hoàn toàn với `Tuan-Bach`:*
 1. **Task 1 (Gán thử)**: Gán thử 3 frame đầu của `clip_092`, ghi nhanh ≥ 3 ca khó ban đầu gửi vào file nháp `edge_cases.csv`.
-2. **Task 3 (Round 1)**: Gán độc lập `clip_092` trên task CVAT riêng (không xem bài `Tuan-Bach`), xuất `v0` vào `submission/cvat_export/v0/<team>_clip_092_p2.xml`.
+2. **Task 3 (Round 1)**: Gán độc lập `clip_092` trên task CVAT riêng (không xem bài `Tuan-Bach`), xuất `v0` vào `submission/cvat_export/v0/N04_clip_092_huongvu.xml`.
 3. **Clip riêng (3 clip)**: Gán độc lập 3 clip riêng còn lại được phân, xuất bản cuối vào `submission/cvat_export/v1/`.
-4. **Task 6 (Round 2)**: Cập nhật `clip_092` theo `guideline_v1`, xuất `v1` vào `submission/cvat_export/v1/<team>_clip_092_p2.xml`.
+4. **Task 6 (Round 2)**: Cập nhật `clip_092` theo `guideline_v1`, xuất `v1` vào `submission/cvat_export/v1/N04_clip_092_huongvu.xml`.
 
 ### Người 3 (`hungnv0903`) — Guideline Owner + CR + Slide
 *Làm song song từ đầu, không phải đợi gán xong mới làm:*
@@ -40,7 +40,7 @@
 1. **Kiểm tra máy & Script**: Chạy `check_setup.py`, `scripts/selftest.py`, chuẩn bị sẵn bộ lệnh `scrub`, `check_tracks`, `iaa_video`, `gold_compare`, `session verify`.
 2. **Chuẩn bị Phiếu QC 2**: Tạo sẵn `submission/qc2_sheet.csv` (khung 60+ dòng chia đều cho 7 clip bắt buộc).
 3. **Kiểm cuốn chiếu (Rolling QA)**: `Tuan-Bach` hoặc `huongvu208` xong clip riêng nào → `huudang-de` chạy `svmlab.check_tracks` và điền QC ngay cho clip đó (không dồn cuối giờ).
-4. **Phân xử `team-gold`**: Ngay khi có 2 bản `v1` của `clip_092`, tạo task mới trên CVAT, nhập 1 bản làm nền, đối chiếu sửa thành `<team>_clip_092_team-gold.xml`.
+4. **Phân xử `team-gold`**: Ngay khi có 2 bản `v1` của `clip_092`, tạo task mới trên CVAT, nhập 1 bản làm nền, đối chiếu sửa thành `N04_clip_092_team-gold.xml`.
 
 ---
 
@@ -51,9 +51,9 @@
 2. Chạy làm sạch & đo tự động:
    ```powershell
    py -m svmlab.cvat_video scrub submission
-   py -m svmlab.iaa_video submission/cvat_export/v0/<p1>.xml submission/cvat_export/v0/<p2>.xml --v1 submission/cvat_export/v1/<p1>.xml submission/cvat_export/v1/<p2>.xml --out submission/iaa_report.md
-   py -m svmlab.gold_compare --gold submission/cvat_export/v1/<team-gold>.xml submission/cvat_export/v1/<p1>.xml submission/cvat_export/v1/<p2>.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team <TEAM> --session-report submission/session.md --out submission/gold_report.md
+   py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_092_tuanbach.xml submission/cvat_export/v0/N04_clip_092_huongvu.xml --v1 submission/cvat_export/v1/N04_clip_092_tuanbach.xml submission/cvat_export/v1/N04_clip_092_huongvu.xml --out submission/iaa_report.md
+   py -m svmlab.gold_compare --gold submission/cvat_export/v1/N04_clip_092_team-gold.xml submission/cvat_export/v1/N04_clip_092_tuanbach.xml submission/cvat_export/v1/N04_clip_092_huongvu.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team N04 --session-report submission/session.md --out submission/gold_report.md
    ```
 3. `hungnv0903` + `huudang-de` điền số liệu vào `iaa_report.md` (Phân tích bất đồng), `decision.md` (`✓ Release` / `⏸ Hold` / `↻ Rework`), và hoàn tất 5 slide `present.pdf`.
 4. Cả nhóm điền `exit_ticket_retro.md` (hoặc form lớp).
-5. Chạy `py -m svmlab.session verify --team <TEAM> --code <SESSION_CODE> --pool data/pool.txt --submission submission` → xanh → `git add`, `commit`, `push` và nộp link LMS.
+5. Chạy `py -m svmlab.session verify --team N04 --code D20-AI20k --pool data/pool.txt --submission submission` → xanh → `git add`, `commit`, `push` và nộp link LMS.

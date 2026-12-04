@@ -2,7 +2,7 @@
 
 - Level học: …
 - Hình thức: nhóm
-- Mã nhóm hoặc mã cá nhân Coach cấp: …
+- Mã nhóm hoặc mã cá nhân Coach cấp: N04
 - Làm cá nhân: không áp dụng
 
 | Tài khoản GitHub | Vai vòng 1 → vòng 2 | Phần việc hoặc tệp phụ trách |
