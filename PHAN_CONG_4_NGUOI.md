@@ -109,7 +109,7 @@ Bạn **không cần gán video**, tập trung vào **tài liệu quy tắc, đ�
      - Viết **5 quy tắc** có mã `R-N04-1` … `R-N04-5` theo mẫu:
        `[R-N04-1] Khi <tình huống>, thì <lớp/thuộc tính> phải <cách gán>, đạt <tiêu chí đo được>.`
   2. Xuất file `submission/guideline_v0.md` thành **`submission/guideline_v0.pdf`** (giữ đúng 1 trang) và push lên GitHub.
-- [ ] **Bước 3 — Task 5: Tổng hợp ca khó & Gửi đề xuất CR**:
+- [x] **Bước 3 — Task 5: Tổng hợp ca khó & Gửi đề xuất CR**: *(đã lập `edge_cases.csv` 5 ca, `cr_form.csv` 3 CR `CR-N04-01..03` đang `chờ duyệt`, `guideline_v1.pdf`, `changelog.md` — nhớ gửi 3 CR này lên form Coach để lấy ít nhất 1 CR `đã duyệt`)*
   1. Điền đủ **≥ 5 ca khó** vào `submission/edge_cases.csv` (lấy 3 ca từ `hungvu208` + 2 ca từ báo cáo bất đồng `iaa_v0` của `huudang-de`), mỗi dòng phải có `clip`, `frame`, `Rule ID`.
   2. Gửi **≥ 3 đề xuất (CR)** lên form của Coach (mỗi CR ghi rõ mã CR, Rule ID, clip/frame, quy tắc cũ và đề xuất mới). **Tuyệt đối không sửa guideline miệng nếu chưa qua form (bị trừ 5 điểm).**
   3. Ghi trạng thái từng CR (`đã duyệt` / `chờ duyệt` / `từ chối`) vào **`submission/cr_ids.txt`** (mỗi dòng: `CR-01 - đã duyệt - Coach`) hoặc `submission/cr_form.csv`.

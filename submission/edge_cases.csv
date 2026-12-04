@@ -1,1 +1,6 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_086,25,"Vạch road_curb ban đêm mờ không đồng đều giữa hai annotator (iaa_v0 F1=0.62, lệch TB 11.1 px, chỉ 16% <= 5 px)","gán toàn bộ lề mờ | chỉ gán đoạn rõ nét",B,R-N04-3,CR-N04-01,chờ duyệt
+EC-02,clip_086,45,"Biển traffic_sign ban đêm bị lệch ngưỡng nhận diện và nhảy box (iaa_v0 F1=0.56 TP=24 FP=15 FN=23; check_tracks #4 f45-48 nhảy 36-50 px)","gán cả biển nhỏ/mờ | bỏ biển dưới ngưỡng kích thước",B,R-N04-4,CR-N04-02,chờ duyệt
+EC-03,clip_023,46,"Biển traffic_sign #0 vắng đúng 1 frame f46 rồi xuất hiện lại không bật occluded (check_tracks QCV-24)","giữ track và bật occluded | cắt kết thúc track",B,R-N04-3,CR-N04-03,chờ duyệt
+EC-04,clip_164,20,"Biển nhỏ #7/#8/#10 ở tốc độ xe 5 fps dịch 17-201 px giữa 2 frame nên IoU < 0.1 (check_tracks 53 ứng viên QCV-21)","giữ cùng track_id vì cùng 1 biển | tách track khi IoU < 0.1",C,R-N04-1,,cần xác nhận CVAT
+EC-05,clip_011,0,"Track #7 road_arrow (f31) và #8/#10 road_curb chỉ xuất hiện 1-2 frame ở mép khung hình (check_tracks QCV-24)","xóa nhãn < 3 frame | giữ nếu rõ nét",A,R-N04-4,,cần xóa/sửa
