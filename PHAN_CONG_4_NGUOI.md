@@ -41,7 +41,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
   6. Mở `submission/prelabel_report.md`, viết thêm tối đa 3 ví dụ track bị sót (`missed`) kèm số frame.
 - [ ] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
   1. Tạo Task video riêng tên `N04_clip_086_tuanbach` với file `clip_086.mp4` (**Track mode**, gán đủ **50 frame**).
-  2. **Không** xem bài của `huongvu208`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_tuanbach.xml`.
+  2. **Không** xem bài của `hungvu208`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_tuanbach.xml`.
   3. **Push ngay lên GitHub** để `huudang-de` đo đồng thuận `v0`:
      ```bash
      git add submission/prelabel/ submission/prelabel_report.md submission/cvat_export/v0/N04_clip_086_tuanbach.xml
@@ -61,7 +61,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
 
 ---
 
-## 2. `huongvu208` (Annotator 2 — Gán nhãn & Ca khó ban đầu)
+## 2. `hungvu208` (Annotator 2 — Gán nhãn & Ca khó ban đầu)
 
 Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip_421`.
 
@@ -73,24 +73,24 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip
   1. Mở `clip_086.mp4` trên CVAT, xem thử frame 0, 25, 49.
   2. Tìm **3 chỗ khó quyết định** (ví dụ: vạch mờ, biển báo bị che khuất, đèn giao thông chói sáng) → nhắn hoặc ghi vào `submission/edge_cases.csv` (ghi rõ `clip_086`, số frame, mô tả ngắn) để `hungnv0903` tổng hợp.
 - [ ] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
-  1. Tạo Task video riêng tên `N04_clip_086_huongvu` với file `clip_086.mp4` (**Track mode**, gán đủ **50 frame**).
-  2. **Không** xem bài của `Tuan-Bach`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_huongvu.xml`.
+  1. Tạo Task video riêng tên `N04_clip_086_hungvu` với file `clip_086.mp4` (**Track mode**, gán đủ **50 frame**).
+  2. **Không** xem bài của `Tuan-Bach`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_hungvu.xml`.
   3. **Push ngay lên GitHub**:
      ```bash
-     git add submission/cvat_export/v0/N04_clip_086_huongvu.xml
-     git commit -m "huongvu208: add clip_086 v0"
+     git add submission/cvat_export/v0/N04_clip_086_hungvu.xml
+     git commit -m "hungvu208: add clip_086 v0"
      git push origin main
      ```
 - [ ] **Bước 4 — Gán 3 clip riêng (`clip_152`, `clip_164`, `clip_421`)**:
   1. Tạo 3 Task video trên CVAT, gán đủ **50 frame** cho từng clip.
   2. Xuất từng file vào `submission/cvat_export/v1/`:
-     - `submission/cvat_export/v1/N04_clip_152_huongvu.xml`
-     - `submission/cvat_export/v1/N04_clip_164_huongvu.xml`
-     - `submission/cvat_export/v1/N04_clip_421_huongvu.xml`
+     - `submission/cvat_export/v1/N04_clip_152_hungvu.xml`
+     - `submission/cvat_export/v1/N04_clip_164_hungvu.xml`
+     - `submission/cvat_export/v1/N04_clip_421_hungvu.xml`
   3. Xong clip nào push clip đó lên GitHub ngay.
 - [ ] **Bước 5 — Task 6: Gán Vòng 2 (`v1`) trên `clip_086`**:
-  1. Đọc `submission/guideline_v1.pdf`, sửa lại task `N04_clip_086_huongvu` trên CVAT.
-  2. Xuất lại XML → lưu vào `submission/cvat_export/v1/N04_clip_086_huongvu.xml` rồi push lên GitHub.
+  1. Đọc `submission/guideline_v1.pdf`, sửa lại task `N04_clip_086_hungvu` trên CVAT.
+  2. Xuất lại XML → lưu vào `submission/cvat_export/v1/N04_clip_086_hungvu.xml` rồi push lên GitHub.
 - [ ] **Bước 6 — Cuối buổi**: Điền phần mẫu `submission/exit_ticket_retro.md` (3 câu tự chấm + 3 câu retro) hoặc form của lớp.
 
 ---
@@ -109,7 +109,7 @@ Bạn **không cần gán video**, tập trung vào **tài liệu quy tắc, đ�
        `[R-N04-1] Khi <tình huống>, thì <lớp/thuộc tính> phải <cách gán>, đạt <tiêu chí đo được>.`
   2. Xuất file `submission/guideline_v0.md` thành **`submission/guideline_v0.pdf`** (giữ đúng 1 trang) và push lên GitHub.
 - [ ] **Bước 3 — Task 5: Tổng hợp ca khó & Gửi đề xuất CR**:
-  1. Điền đủ **≥ 5 ca khó** vào `submission/edge_cases.csv` (lấy 3 ca từ `huongvu208` + 2 ca từ báo cáo bất đồng `iaa_v0` của `huudang-de`), mỗi dòng phải có `clip`, `frame`, `Rule ID`.
+  1. Điền đủ **≥ 5 ca khó** vào `submission/edge_cases.csv` (lấy 3 ca từ `hungvu208` + 2 ca từ báo cáo bất đồng `iaa_v0` của `huudang-de`), mỗi dòng phải có `clip`, `frame`, `Rule ID`.
   2. Gửi **≥ 3 đề xuất (CR)** lên form của Coach (mỗi CR ghi rõ mã CR, Rule ID, clip/frame, quy tắc cũ và đề xuất mới). **Tuyệt đối không sửa guideline miệng nếu chưa qua form (bị trừ 5 điểm).**
   3. Ghi trạng thái từng CR (`đã duyệt` / `chờ duyệt` / `từ chối`) vào **`submission/cr_ids.txt`** (mỗi dòng: `CR-01 - đã duyệt - Coach`) hoặc `submission/cr_form.csv`.
   4. Tạo **`submission/guideline_v1.pdf`** (chỉ áp dụng các CR đã duyệt; nếu chưa CR nào được duyệt thì giữ nội dung v0) và điền **`submission/changelog.md`** (mỗi dòng kèm CR ID; nếu chưa áp dụng CR nào ghi `Chưa áp dụng thay đổi`).
@@ -129,25 +129,25 @@ Bạn phụ trách **kiểm tra lỗi, phân xử bản chuẩn `team-gold`, ch�
 
 - [ ] **Bước 1 — Chuẩn bị Phiếu QC 2 trước (`submission/qc2_sheet.csv`)**:
   - Tạo sẵn khung 60+ dòng chia cho 7 clip bắt buộc (mỗi clip ~9 dòng ở đầu/giữa/cuối clip) để lát chỉ cần điền `frame`, `track_id`, `qc_code`, `severity`, `Rule ID`.
-- [ ] **Bước 2 — Đo IAA Vòng 1 (`v0`) ngay khi `Tuan-Bach` & `huongvu208` push `clip_086` v0**:
+- [ ] **Bước 2 — Đo IAA Vòng 1 (`v0`) ngay khi `Tuan-Bach` & `hungvu208` push `clip_086` v0**:
   ```powershell
   git pull origin main
   py -m svmlab.check_tracks submission/cvat_export/v0/N04_clip_086_tuanbach.xml
-  py -m svmlab.check_tracks submission/cvat_export/v0/N04_clip_086_huongvu.xml
-  py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_huongvu.xml --out iaa_v0.md
+  py -m svmlab.check_tracks submission/cvat_export/v0/N04_clip_086_hungvu.xml
+  py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_hungvu.xml --out iaa_v0.md
   ```
   - Mở `iaa_v0.md`, chọn 3 chỗ bất đồng lớn nhất gửi `hungnv0903` làm CR.
 - [ ] **Bước 3 — Kiểm cuốn chiếu các clip riêng**:
-  - Cứ `Tuan-Bach` hoặc `huongvu208` push xong clip riêng nào vào `submission/cvat_export/v1/`, chạy ngay `py -m svmlab.check_tracks <file.xml>` để bắt lỗi `QCV-21..24` và điền vào `submission/qc2_sheet.csv` (tổng ≥ 60 nhãn hợp lệ trên cả 7 clip).
+  - Cứ `Tuan-Bach` hoặc `hungvu208` push xong clip riêng nào vào `submission/cvat_export/v1/`, chạy ngay `py -m svmlab.check_tracks <file.xml>` để bắt lỗi `QCV-21..24` và điền vào `submission/qc2_sheet.csv` (tổng ≥ 60 nhãn hợp lệ trên cả 7 clip).
 - [ ] **Bước 4 — Task 6: Tạo `team-gold` cho `clip_086`**:
-  1. Khi có 2 file `v1` (`N04_clip_086_tuanbach.xml` và `N04_clip_086_huongvu.xml`), tạo **Task mới** trên CVAT với `clip_086.mp4`.
+  1. Khi có 2 file `v1` (`N04_clip_086_tuanbach.xml` và `N04_clip_086_hungvu.xml`), tạo **Task mới** trên CVAT với `clip_086.mp4`.
   2. Bấm `Actions → Upload annotations → CVAT for video 1.1`, nạp 1 file `v1` làm nền.
   3. Đối chiếu 2 bản theo `guideline_v1`, sửa các chỗ lệch thành bản chuẩn rồi xuất ra **`submission/cvat_export/v1/N04_clip_086_team-gold.xml`**.
 - [ ] **Bước 5 — Hợp nhất & Nộp bài (15 phút cuối)**:
   ```powershell
   py -m svmlab.cvat_video scrub submission
-  py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_huongvu.xml --v1 submission/cvat_export/v1/N04_clip_086_tuanbach.xml submission/cvat_export/v1/N04_clip_086_huongvu.xml --out submission/iaa_report.md
-  py -m svmlab.gold_compare --gold submission/cvat_export/v1/N04_clip_086_team-gold.xml submission/cvat_export/v1/N04_clip_086_tuanbach.xml submission/cvat_export/v1/N04_clip_086_huongvu.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team N04 --session-report submission/session.md --out submission/gold_report.md
+  py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_hungvu.xml --v1 submission/cvat_export/v1/N04_clip_086_tuanbach.xml submission/cvat_export/v1/N04_clip_086_hungvu.xml --out submission/iaa_report.md
+  py -m svmlab.gold_compare --gold submission/cvat_export/v1/N04_clip_086_team-gold.xml submission/cvat_export/v1/N04_clip_086_tuanbach.xml submission/cvat_export/v1/N04_clip_086_hungvu.xml --qc submission/qc2_sheet.csv --qc-exports submission/cvat_export/v1 --team N04 --session-report submission/session.md --out submission/gold_report.md
   ```
   - Điền mục **Phân tích bất đồng** trong `submission/iaa_report.md`.
   - Điền `submission/decision.md` (dòng `Quyết định:` ghi đúng `✓ Release`, `⏸ Hold` hoặc `↻ Rework` khớp `gold_report.md` kèm số liệu).
