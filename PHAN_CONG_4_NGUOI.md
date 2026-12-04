@@ -1,3 +1,4 @@
+
 # Hướng Dẫn Chi Tiết Từng Bước Cho 4 Thành Viên — Nhóm `N04` (Phiên `D20-AI20k`)
 
 > **Mỗi người làm phần của mình theo từng bước đánh số bên dưới**, xong bước nào tích `[x]` bước đó rồi push lên GitHub. Không cần đợi nhau!
@@ -25,11 +26,11 @@
 
 Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip_023`.
 
-- [ ] **Bước 1 — Kéo code mới nhất về máy**:
+- [x] **Bước 1 — Kéo code mới nhất về máy**:
   ```bash
   git pull origin main
   ```
-- [ ] **Bước 2 — Task 2: Review Pre-label trên `clip_023`** *(hoặc `clip_011`)*:
+- [x] **Bước 2 — Task 2: Review Pre-label trên `clip_023`** *(hoặc `clip_011`)*:
   1. Nhận XML pre-label mẫu từ Coach (hoặc model `YOLOE-26s-seg` trên CVAT), lưu bản **gốc** vào `submission/prelabel/N04_clip_023_model.xml`.
   2. Tạo Task video `clip_023` trên CVAT, nạp XML pre-label vào (`Actions → Upload annotations → CVAT for video 1.1`).
   3. Mở danh sách Track, kiểm tra **tối đa 10 track đầu** (giữ nguyên / sửa khung-thuộc tính / xóa track sai / vẽ thêm track bị sót).
@@ -39,7 +40,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
      py -m svmlab.prelabel_acceptance --prelabel submission/prelabel/N04_clip_023_model.xml --corrected submission/prelabel/N04_clip_023_review.xml --model "YOLOE-26s-seg" --reviewed-ids "0,1" --out submission/prelabel_report.md
      ```
   6. Mở `submission/prelabel_report.md`, viết thêm tối đa 3 ví dụ track bị sót (`missed`) kèm số frame.
-- [ ] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
+- [x] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
   1. Tạo Task video riêng tên `N04_clip_086_tuanbach` với file `clip_086.mp4` (**Track mode**, gán đủ **50 frame**).
   2. **Không** xem bài của `hungvu208`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_tuanbach.xml`.
   3. **Push ngay lên GitHub** để `huudang-de` đo đồng thuận `v0`:
@@ -48,7 +49,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
      git commit -m "Tuan-Bach: add prelabel and clip_086 v0"
      git push origin main
      ```
-- [ ] **Bước 4 — Gán 3 clip riêng (`clip_004`, `clip_011`, `clip_023`)**:
+- [x] **Bước 4 — Gán 3 clip riêng (`clip_004`, `clip_011`, `clip_023`)**:
   1. Tạo 3 Task video trên CVAT, gán đủ **50 frame** cho từng clip.
   2. Xuất từng file vào `submission/cvat_export/v1/`:
      - `submission/cvat_export/v1/N04_clip_004_tuanbach.xml`
@@ -65,14 +66,14 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_004`, `clip_011`, `clip
 
 Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip_421`.
 
-- [ ] **Bước 1 — Kéo code mới nhất về máy**:
+- [x] **Bước 1 — Kéo code mới nhất về máy**:
   ```bash
   git pull origin main
   ```
 - [ ] **Bước 2 — Task 1: Gán thử 3 frame tìm ca khó ban đầu**:
   1. Mở `clip_086.mp4` trên CVAT, xem thử frame 0, 25, 49.
   2. Tìm **3 chỗ khó quyết định** (ví dụ: vạch mờ, biển báo bị che khuất, đèn giao thông chói sáng) → nhắn hoặc ghi vào `submission/edge_cases.csv` (ghi rõ `clip_086`, số frame, mô tả ngắn) để `hungnv0903` tổng hợp.
-- [ ] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
+- [x] **Bước 3 — Task 3: Gán độc lập Vòng 1 (`v0`) trên `clip_086`**:
   1. Tạo Task video riêng tên `N04_clip_086_hungvu` với file `clip_086.mp4` (**Track mode**, gán đủ **50 frame**).
   2. **Không** xem bài của `Tuan-Bach`. Gán xong xuất XML → lưu vào `submission/cvat_export/v0/N04_clip_086_hungvu.xml`.
   3. **Push ngay lên GitHub**:
@@ -81,7 +82,7 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip
      git commit -m "hungvu208: add clip_086 v0"
      git push origin main
      ```
-- [ ] **Bước 4 — Gán 3 clip riêng (`clip_152`, `clip_164`, `clip_421`)**:
+- [x] **Bước 4 — Gán 3 clip riêng (`clip_152`, `clip_164`, `clip_421`)**:
   1. Tạo 3 Task video trên CVAT, gán đủ **50 frame** cho từng clip.
   2. Xuất từng file vào `submission/cvat_export/v1/`:
      - `submission/cvat_export/v1/N04_clip_152_hungvu.xml`
@@ -99,10 +100,10 @@ Bạn phụ trách **4 clip**: `clip_086` (chung), `clip_152`, `clip_164`, `clip
 
 Bạn **không cần gán video**, tập trung vào **tài liệu quy tắc, đề xuất (CR) và 5 slide**.
 
-- [ ] **Bước 1 — Kéo code & hoàn thiện hồ sơ nền**:
+- [x] **Bước 1 — Kéo code & hoàn thiện hồ sơ nền**:
   1. Mở `TEAM.md`, điền dòng `Level học:` (`L2` hoặc `L3`).
   2. Mở `submission/clip_metadata.csv`, chép thông tin của **7 clip nhóm N04** (`clip_086`, `clip_004`, `clip_011`, `clip_023`, `clip_152`, `clip_164`, `clip_421`) từ file `clip_metadata.csv` ở thư mục gốc vào.
-- [ ] **Bước 2 — Task 1: Viết `guideline_v0.pdf` (tối đa 1 trang)**:
+- [x] **Bước 2 — Task 1: Viết `guideline_v0.pdf` (tối đa 1 trang)**:
   1. Mở `submission/guideline_v0.md`, điền đủ:
      - Vì sao chọn 5 lớp (`lane`, `road_curb`, `traffic_light`, `traffic_sign`, `road_arrow`).
      - Viết **5 quy tắc** có mã `R-N04-1` … `R-N04-5` theo mẫu:
@@ -113,7 +114,7 @@ Bạn **không cần gán video**, tập trung vào **tài liệu quy tắc, đ�
   2. Gửi **≥ 3 đề xuất (CR)** lên form của Coach (mỗi CR ghi rõ mã CR, Rule ID, clip/frame, quy tắc cũ và đề xuất mới). **Tuyệt đối không sửa guideline miệng nếu chưa qua form (bị trừ 5 điểm).**
   3. Ghi trạng thái từng CR (`đã duyệt` / `chờ duyệt` / `từ chối`) vào **`submission/cr_ids.txt`** (mỗi dòng: `CR-01 - đã duyệt - Coach`) hoặc `submission/cr_form.csv`.
   4. Tạo **`submission/guideline_v1.pdf`** (chỉ áp dụng các CR đã duyệt; nếu chưa CR nào được duyệt thì giữ nội dung v0) và điền **`submission/changelog.md`** (mỗi dòng kèm CR ID; nếu chưa áp dụng CR nào ghi `Chưa áp dụng thay đổi`).
-- [ ] **Bước 4 — Task 7: Làm sẵn khung 5 slide (`submission/present.pdf`)**:
+- [x] **Bước 4 — Task 7: Làm sẵn khung 5 slide (`submission/present.pdf`)**: *(đã có khung, cuối buổi điền thêm số liệu IAA/Gold/QC)*
   - Slide 1: 7 clip được phân + kết quả Pre-label (tỷ lệ accept/edit/delete).
   - Slide 2: Quy trình & phân vai 4 người.
   - Slide 3: Bảng số liệu đồng thuận `v0 → v1` (lấy từ `iaa_report.md`).
@@ -127,9 +128,9 @@ Bạn **không cần gán video**, tập trung vào **tài liệu quy tắc, đ�
 
 Bạn phụ trách **kiểm tra lỗi, phân xử bản chuẩn `team-gold`, chạy script đo và nộp bài**.
 
-- [ ] **Bước 1 — Chuẩn bị Phiếu QC 2 trước (`submission/qc2_sheet.csv`)**:
+- [x] **Bước 1 — Chuẩn bị Phiếu QC 2 trước (`submission/qc2_sheet.csv`)**: *(đã điền 54/60 nhãn cho 6 clip riêng, còn ≥ 6 nhãn `clip_086`)*
   - Tạo sẵn khung 60+ dòng chia cho 7 clip bắt buộc (mỗi clip ~9 dòng ở đầu/giữa/cuối clip) để lát chỉ cần điền `frame`, `track_id`, `qc_code`, `severity`, `Rule ID`.
-- [ ] **Bước 2 — Đo IAA Vòng 1 (`v0`) ngay khi `Tuan-Bach` & `hungvu208` push `clip_086` v0**:
+- [x] **Bước 2 — Đo IAA Vòng 1 (`v0`) ngay khi `Tuan-Bach` & `hungvu208` push `clip_086` v0**:
   ```powershell
   git pull origin main
   py -m svmlab.check_tracks submission/cvat_export/v0/N04_clip_086_tuanbach.xml
@@ -137,7 +138,7 @@ Bạn phụ trách **kiểm tra lỗi, phân xử bản chuẩn `team-gold`, ch�
   py -m svmlab.iaa_video submission/cvat_export/v0/N04_clip_086_tuanbach.xml submission/cvat_export/v0/N04_clip_086_hungvu.xml --out iaa_v0.md
   ```
   - Mở `iaa_v0.md`, chọn 3 chỗ bất đồng lớn nhất gửi `hungnv0903` làm CR.
-- [ ] **Bước 3 — Kiểm cuốn chiếu các clip riêng**:
+- [x] **Bước 3 — Kiểm cuốn chiếu các clip riêng**: *(đã chạy `check_tracks` cả 6 clip riêng, còn mở CVAT xác nhận các dòng gợi ý QCV-21/23/24)*
   - Cứ `Tuan-Bach` hoặc `hungvu208` push xong clip riêng nào vào `submission/cvat_export/v1/`, chạy ngay `py -m svmlab.check_tracks <file.xml>` để bắt lỗi `QCV-21..24` và điền vào `submission/qc2_sheet.csv` (tổng ≥ 60 nhãn hợp lệ trên cả 7 clip).
 - [ ] **Bước 4 — Task 6: Tạo `team-gold` cho `clip_086`**:
   1. Khi có 2 file `v1` (`N04_clip_086_tuanbach.xml` và `N04_clip_086_hungvu.xml`), tạo **Task mới** trên CVAT với `clip_086.mp4`.
